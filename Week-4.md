@@ -1,9 +1,9 @@
-Maandag: Op maandag hebben we het gehad over geospatial data. Hierbij ging het over kaarten en hoe je een kaart kunt inladen in JavaScript met GeoJSON. Verder mochten we werken aan ons project.
+Maandag: Op maandag hebben we van Danny uitleg gekregen over asynchronisch programmeren.
 
-Dinsdag:
+Dinsdag: Dinsdag zijn we vrij. Hierbij heb ik aan mijn project gewerkt.
 
-Woensdag:
+Woensdag: Op woensdag kwamen er mensen van Rijkswaterstaat langs om uitleg te geven over hoe hun een project starten en alle stappen die ze doorlopen. Hierna gingen ze nog naar ons werk kijken en konden we nog vragen stellen. Ze zoeken ook nog stageplekken :). 
 
-Donderdag:
+Donderdag: Op donderdag zijn we vrij. Hierbij heb ik aan mijn project gewerkt.
 
-Vrijdag:
+Vrijdag: Op vrijdag hebben we van Vincent uitleg gekregen over interactive storytelling. Hierbij kregen we nog een opdracht en daarna mochten we doorwerken aan ons project.
