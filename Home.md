@@ -10,5 +10,5 @@ Ik heb de tech-track gekozen, omdat ik de tech-richting erg interessant vind met
 
 Deze 6 weken ben ik bezig geweest om in Sveltekit een datavisualisatie te maken van een zelf gekozen onderwerp/dataset, met behulp van D3 en JavaScript.
 
-It was quite a rollercoaster :)!
+It was quite a rollercoaster! :)
 
