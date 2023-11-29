@@ -12,3 +12,15 @@ Deze 6 weken ben ik bezig geweest om in Sveltekit een datavisualisatie te maken 
 
 It was quite a rollercoaster! :)
 
+
+Resources:
+* https://github.com/cmda-tt/course-23-24/tree/main (lesmateriaal + slides)
+* https://www.kaggle.com/datasets/unsdsn/world-happiness (dataset)
+* https://codepen.io/vijnv/pen/eYEKXve?editors=1010 (CodePens van Vincent)
+* https://observablehq.com/@d3/gallery?utm_source=d3js-org&utm_medium=hero&utm_campaign=try-observable (Voorbeelden D3 grafieken, inspiratie opdoen)
+* https://www.d3indepth.com/ (Voor algemene code, code voor maken van een bar chart en voor scale & axis)
+* https://www.freecodecamp.org/news/how-to-build-a-dropdown-menu-with-javascript/ (Maken van dropdown menu)
+* https://chat.openai.com/ (Voor alle hulp en vragen over code of als iets niet werkte)
+* https://vercel.com/donnas-projects-8c6c16d1/world-happiness (Deployen)
+
+
