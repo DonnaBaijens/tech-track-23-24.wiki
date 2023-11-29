@@ -1,6 +1,7 @@
-Maandag: Op maandag hebben we een les gehad van Danny. De les ging over het opzetten van een boilerplate. We hebben Sveltekit gedownload en opgezet. Alles staat klaar om te beginnen met je datavisualisatie. We hebben npm en node geïnstalleerd.
+Maandag: Op maandag hebben we een les gehad van Danny. De les ging over het opzetten van een boilerplate. We hebben Sveltekit gedownload en opgezet. Alles staat klaar om te beginnen met je datavisualisatie. We hebben npm en node geïnstalleerd. Het werd goed uitgelegd en Sveltekit is gelukt. Ook werd Git gedownload. Ik had hier nog nooit mee gewerkt, dus Julia Hoek heeft mij geholpen met hoe Git werkt en hoe dit samen gaat met GitHub. Het klinkt allemaal maar lastig, maar de opzet staat allemaal. :)
 
 Dinsdag: Deze dag zijn we vrij. We hadden als huiswerk om te zoeken naar een dataset die je interessant vindt om te gebruiken voor je onderwerp en eindopdracht. We moesten datavisualisaties analyseren. Zie hieronder:
+
 
 
 Woensdag: We hebben drie datastructuren besproken in de les: CSV, JSON en XML. Wij gebruiken voornamelijk JSON voor JavaScript.
