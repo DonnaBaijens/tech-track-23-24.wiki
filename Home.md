@@ -13,6 +13,8 @@ Deze 6 weken ben ik bezig geweest om in Sveltekit een datavisualisatie te maken 
 It was quite a rollercoaster! :)
 
 
+
+
 Resources:
 * https://github.com/cmda-tt/course-23-24/tree/main (lesmateriaal + slides)
 * https://www.kaggle.com/datasets/unsdsn/world-happiness (dataset)
