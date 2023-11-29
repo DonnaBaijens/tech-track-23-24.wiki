@@ -1,6 +1,6 @@
-Maandag: Vandaag hebben we een survey in moeten vullen met een paar random vragen over tech track en andere informatie over je leven, dus bijvoorbeeld de kleuren van je outfit, wat je vroeger wilde worden, etc. Hiermee ging Laura een demo geven over JavaScript en hoe je bepaalde dingen kunt aanpassen.
+Maandag: Vandaag hebben we een survey in moeten vullen met een paar random vragen over tech track en andere informatie over je leven, dus bijvoorbeeld de kleuren van je outfit, wat je vroeger wilde worden, etc. Hiermee ging Laura een demo geven over JavaScript en hoe je bepaalde dingen kunt aanpassen. Dit was een interessant begin van deze tech track. 
 
-Dinsdag: Dinsdag zijn wij vrij. Ik heb de huiswerkopdrachten gemaakt voor woensdag, en ik ben ook alvast begonnen met de huiswerkopdrachten van donderdag, voor vrijdag.
+Dinsdag: Dinsdag zijn wij vrij. Ik heb de huiswerkopdrachten gemaakt voor woensdag van freeCodeCamp, en ik ben ook alvast begonnen met de huiswerkopdrachten van donderdag, voor de les van vrijdag.
 
 Woensdag: Hoe schrijf je beter JavaScript? Hoe zorg je voor een goeie structuur van je code? Dit werd uitgelegd vandaag.
 
