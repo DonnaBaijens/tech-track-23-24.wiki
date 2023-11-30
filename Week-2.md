@@ -7,6 +7,14 @@ Dinsdag: Deze dag zijn we vrij. We hadden als huiswerk om te zoeken naar een dat
 
 Ik heb hierboven ook twee datasets vernoemd die mij wel interessant lijken voor de opdracht.
 
+Verder had ik nog een paar ideeën, namelijk:
+* Beste volleybal landen en dan topspeler per land laten zien
+* Meeste prijzen per land van volleybal
+* Top 10 volleybal landen
+* Muziek
+* Series op Netflix
+* Cocktails (ingrediënten)
+
 Woensdag: We hebben drie datastructuren besproken in de les: CSV, JSON en XML. Wij gebruiken voornamelijk JSON voor JavaScript. Het is dus ook handig als je een CSV file hebt, om die om te zetten naar JSON, zodat je er gelijk mee kunt werken in JavaScript. 
 
 Donderdag: We hadden vandaag les in plaats van vrijdag. De les was online door de storm die over ons land heen ging. We moesten schetsen maken voor ons eindidee en onderwerp. Hierbij moesten we een paar dingen noteren, zoals het verhaal, of er een API key nodig is, wat voor data allemaal in de dataset te zien is, etc. Ik zat nog te twijfelen tussen twee onderwerpen: World Happiness Report of Women Volleyball Players. Ik speel zelf volleybal, alleen er was echt geen goeie dataset te vinden over volleybal; het was meer stukjes geknipt uit video's en daar dan commentaar bij, niet over prijzen of speelsters of grote toernooien. Ik vond Happiness interessant, omdat het opvalt dat Scandinavische landen altijd hoog scoren, en ik vond het bij deze dataset interessant dat het om bepaalde factoren ging die gemeten waren waar het geluk van afhangt: Economy, Family, Health, Freedom en Trust. Dit is interessant om wat mee te doen met bijvoorbeeld een wereldkaart of een bubble plot.
