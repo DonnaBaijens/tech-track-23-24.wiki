@@ -15,18 +15,12 @@ Hieronder zie je een screenshot van mijn template op Miro. Onderaan moesten we s
 
 ***
 
-<img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/63929cd2-c783-42b5-87c9-df8d28924976"  />
-
-<img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/02f6d0ce-c932-4f5c-9949-8e1642e5aef0" />
-
-<img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/8c439aa6-6518-4724-9480-d60620999229 />
-
-<img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/51c40ed4-4b92-4739-9148-8fc2935d95e8 />
-
-<img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/ded8e593-c72f-4ff8-98fc-8920d786188d />
-
-<img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/5df17a93-fb88-4d7b-81e1-ec90d493c7d2 />
-
+![IMG_3188](https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/276082c9-41f1-4665-8e46-1ae6e1a59e54)
+![IMG_3189](https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/689085c3-29f3-43f0-b485-4da8a9f1260f)
+![IMG_3190](https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/0e5477ee-f0ed-44ff-b730-7335fefb00f5)
+![IMG_3191](https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/2f626c06-7a26-4c01-a346-f2ca65a07faf)
+![IMG_3192](https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/81846a64-74c4-45de-8021-2c1390ea5466)
+![IMG_3193](https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/55aee432-3f8d-4dd4-baca-e73fe0b05995)
 
 ***
 
