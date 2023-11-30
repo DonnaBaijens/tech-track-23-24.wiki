@@ -1,6 +1,6 @@
 Maandag: Op maandag hebben we les gekregen van Laura en Vincent over de introductie van D3. Hiermee gaan wij werken in Sveltekit. Het is een free, open-source library. We hebben uitleg gekregen hierover. Er werd verteld dat je met D3 heel gemakkelijk grafieken kan maken naar jouw persoonlijke wens. 
 
-Dinsdag: Op dinsdag zijn we vrij.
+Dinsdag: Op dinsdag zijn we vrij. Ik heb alle opdrachtjes gemaakt van het huiswerk. Dit waren er 39. Deze opdrachtjes hebben mij erg geholpen met het begrijpen van D3 en JavaScript. Dit was erg fijn.
 
 Woensdag: Op woensdag hebben we les gekregen over Scales in D3 en hoe je hiermee kunt werken. Dit gaat over de x- en y-as, en hoe je hiermee verschillende dingen kunt maken/toepassen. We hebben gekeken naar CodePens die een grafiek laten zien met x- en y-as, waaronder deze:
 * https://codepen.io/vijnv/pen/eYEKXve?editors=1010
