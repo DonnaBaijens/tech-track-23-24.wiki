@@ -5,7 +5,7 @@ Dinsdag: Deze dag zijn we vrij. We hadden als huiswerk om te zoeken naar een dat
 * https://www.kaggle.com/datasets/unsdsn/world-happiness
 * https://www.kaggle.com/datasets/johnpendenque/women-volleyball-players
 
-``````Ik heb hierboven ook twee datasets vernoemd die mij wel interessant lijken voor de opdracht.
+Ik heb hierboven ook twee datasets vernoemd die mij wel interessant lijken voor de opdracht.
 
 Woensdag: We hebben drie datastructuren besproken in de les: CSV, JSON en XML. Wij gebruiken voornamelijk JSON voor JavaScript. Het is dus ook handig als je een CSV file hebt, om die om te zetten naar JSON, zodat je er gelijk mee kunt werken in JavaScript. 
 
