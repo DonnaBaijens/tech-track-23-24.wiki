@@ -23,3 +23,4 @@ Wat beter had gekund, is dat ik natuurlijk nog wel meer code had kunnen toevoege
 
 Ik wil jullie bedanken voor de leuke 6 weken en als laatste: Stay happy!
 
+<img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/2c8b514c-0631-46f0-8a3e-969cad59378b" width=80px height=80px />
