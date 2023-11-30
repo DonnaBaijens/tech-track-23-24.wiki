@@ -8,6 +8,6 @@ https://codepen.io/vijnv/pen/eYEKXve?editors=1010
 Donderdag: Op donderdag zijn we vrij. Hierbij heb ik gekeken naar grafieken op D3inDepth en Observable.
 
 Vrijdag: Op vrijdag hebben we les gekregen over Advanced & Interactive D3. Deze uitleg is gegeven door Robert Spier, ex-docent van CMD. Er werd verteld over filters en dit vond ik erg interessant om te gebruiken bij mijn eigen ontwerp. Hierbij heb ik aantekeningen gemaakt voor in mijn Wiki, in mijn notities op mijn telefoon. Zie hieronder:
-<img src='https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/2d3e1fac-c9ab-421e-8b9c-e9b209254dfb' width=80px height=80px />
-<img src='https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/b03f58df-2651-4f84-aa32-2d5c7e1053a4' width=80px height=80px />
+<img src='https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/2d3e1fac-c9ab-421e-8b9c-e9b209254dfb' width=200px height=200px />
+<img src='https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/b03f58df-2651-4f84-aa32-2d5c7e1053a4' width=200px height=200px />
 
