@@ -19,13 +19,13 @@ Hieronder zie je een screenshot van mijn template op Miro. Onderaan moesten we s
 
 <img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/02f6d0ce-c932-4f5c-9949-8e1642e5aef0" width=50% height=50% />
 
-<img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/8c439aa6-6518-4724-9480-d60620999229 width=50% height=50% />
+<img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/8c439aa6-6518-4724-9480-d60620999229 width=auto height=auto />
 
-<img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/51c40ed4-4b92-4739-9148-8fc2935d95e8 width=50% height=50% />
+<img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/51c40ed4-4b92-4739-9148-8fc2935d95e8 width=auto height=auto />
 
-<img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/ded8e593-c72f-4ff8-98fc-8920d786188d width=50% height=50% />
+<img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/ded8e593-c72f-4ff8-98fc-8920d786188d width=auto height=auto />
 
-<img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/5df17a93-fb88-4d7b-81e1-ec90d493c7d2 width=50% height=50% />
+<img src="https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/5df17a93-fb88-4d7b-81e1-ec90d493c7d2 width=auto height=auto />
 
 
 ***
