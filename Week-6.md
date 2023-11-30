@@ -21,10 +21,10 @@ Ik heb ervoor gekozen om een dropdown menu te maken voor waar ik nu een h2 heb s
 Ik heb nog aantekeningen van de les. Zie hieronder:
 ***
 
-<img src='https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/2d3e1fac-c9ab-421e-8b9c-e9b209254dfb' width=200px height=240px />
+<img src='https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/af90b878-ec87-4d30-9cb7-0ba9752486cf' width=200px height=240px />
 
 Dinsdag: Op dinsdag hebben we geen les. Ik heb alleen maar aan mijn opdracht gezeten. Ik heb ervoor gezorgd dat de dropdown helemaal goed werkt en goed gestyled is zoals ik hem wilde, in het midden en met hetzelfde lettertype als de hoofdtitel. Verder heb ik smileys als svg in de bars gekregen. Ik heb er voor gekozen om geen halve smileys aan het einde te hebben, dus dat ze worden afgesneden, maar om gewoon alleen hele smileys in de bar lengte te doen. Dit is een persoonlijke ontwerpkeuze. Hieronder zie je hoe het eruit ziet. Ik ben nog van plan om de getallen achter de bars te doen, want nu is het niet zo goed te lezen in de bars. Verder ben ik ook bezig om per optie een andere svg in de bars te doen, dus bij Happiness Score wil ik de smileys, bij Familiy wil ik een familie, liefdevol icoon, bij Health iets van gezondheid en bij Freedom over vrijheid, een vogel misschien. Ik weet alleen niet of dit onoverzichtelijk gaat worden, dus ik ga dit eerst proberen en daarna beslissen of ik het ga doen, want deze smileys zijn ook best druk al, maar het is wel erg leuk en schattig, en het belangrijkste: het past bij het thema, want mijn algemene dataset gaat natuurlijk over World Happiness, en daar horen smileys bij :). Hieronder zie je de smileys. 
-![image](https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/af90b878-ec87-4d30-9cb7-0ba9752486cf)
+![image](https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/cdba3e2b-bd64-4da8-8a80-c79f5e65a970)
 
 
 Verder ben ik nog van plan om de styling nog aan te passen van de filters van de jaartallen en om nog een paar kleine dingen toe te voegen of te veranderen. Hierna moet ik de site deployen en op een server zetten. 
