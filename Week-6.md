@@ -19,6 +19,8 @@ Maandag: Op maandag hebben we les gehad over refactoring en deployen van je webs
 Ik heb ervoor gekozen om een dropdown menu te maken voor waar ik nu een h2 heb staan met Family, om daar meerdere factoren toe te voegen. Ik wil dus een dropdown menu die de data van vijf jaartallen (vijf datasets) laat zien, met de opties: Happiness Score, Family, Freedom en Health (Life Expectancy). Dit zijn dus ook de keys die ik heb veranderd naar hoe ze hier staan aangegeven, zonder punten en gekke afkortingen etc. Ik heb dit dropdown menu als ondertitel, zodat je als gebruiker kunt kiezen welke factor/optie je wilt zien per jaar en wat voor verschil hierin zit. Zo heb ik dus vier opties in een dropdown menu met daaronder een filter waaruit je tussen vijf jaartallen (datasets) kunt kiezen. 
 
 Ik heb nog aantekeningen van de les. Zie hieronder:
+***
+
 <img src='https://github.com/DonnaBaijens/tech-track-23-24/assets/116149324/2d3e1fac-c9ab-421e-8b9c-e9b209254dfb' width=200px height=240px />
 
 Dinsdag: Op dinsdag hebben we geen les. Ik heb alleen maar aan mijn opdracht gezeten. Ik heb ervoor gezorgd dat de dropdown helemaal goed werkt en goed gestyled is zoals ik hem wilde, in het midden en met hetzelfde lettertype als de hoofdtitel. Verder heb ik smileys als svg in de bars gekregen. Ik heb er voor gekozen om geen halve smileys aan het einde te hebben, dus dat ze worden afgesneden, maar om gewoon alleen hele smileys in de bar lengte te doen. Dit is een persoonlijke ontwerpkeuze. Hieronder zie je hoe het eruit ziet. Ik ben nog van plan om de getallen achter de bars te doen, want nu is het niet zo goed te lezen in de bars. Verder ben ik ook bezig om per optie een andere svg in de bars te doen, dus bij Happiness Score wil ik de smileys, bij Familiy wil ik een familie, liefdevol icoon, bij Health iets van gezondheid en bij Freedom over vrijheid, een vogel misschien. Ik weet alleen niet of dit onoverzichtelijk gaat worden, dus ik ga dit eerst proberen en daarna beslissen of ik het ga doen, want deze smileys zijn ook best druk al, maar het is wel erg leuk en schattig, en het belangrijkste: het past bij het thema, want mijn algemene dataset gaat natuurlijk over World Happiness, en daar horen smileys bij :). Hieronder zie je de smileys. 
@@ -35,3 +37,7 @@ Woensdag: Op woensdag heb ik de hele dag aan de deadline gezeten. Ik was niet he
 - ervoor gezorgd dat het jaar waar je in zit oranje blijft als je naar een andere factor gaat, maar ook dat het oranje blijft als je op de dropdown klikt, niet dat het weer geel wordt. ook als je uberhaupt ergens anders klikt op het scherm, dat de button oranje blijft en niet weer geel wordt en het dus 'wegvaagt'. 
 
 Ik ben heel blij dat ik dit allemaal nog heb gefixt. :))
+
+Donderdag: Op donderdag heb ik mijn Wiki afgemaakt en alles klaargezet om in te leveren. Ik heb nog commentaar toegevoegd bij de code voor de mondeling voor mezelf, maar ook voor jullie :). Ik heb op DLO een zip bestand ingeleverd en ik heb de Wiki ook bijgevoegd. De link van Vercel staat er ook bij. Hierop staat mijn site live op de server.
+
+Vrijdag: Mondeling :) !!
