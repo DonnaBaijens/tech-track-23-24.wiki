@@ -1,4 +1,4 @@
-Maandag: Op maandag hebben we van Danny uitleg gekregen over asynchronisch programmeren.
+Maandag: Op maandag hebben we van Danny uitleg gekregen over asynchronisch programmeren. Dit betekent dat als je 1 functie uitvoert die lang duurt bijvoorbeeld, dat je toch verder kunt gaan met andere functies en dat hij dit tegelijkertijd uitvoert, in plaats van wachten tot die taak is voltooid.
 
 Dinsdag: Dinsdag zijn we vrij. Hierbij heb ik aan mijn project gewerkt.
 
