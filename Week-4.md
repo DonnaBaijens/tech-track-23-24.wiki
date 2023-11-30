@@ -1,4 +1,4 @@
-Maandag: Op maandag hebben we van Danny uitleg gekregen over asynchronisch programmeren. Dit betekent dat als je 1 functie uitvoert die lang duurt bijvoorbeeld, dat je toch verder kunt gaan met andere functies en dat hij dit tegelijkertijd uitvoert, in plaats van wachten tot die taak is voltooid.
+Maandag: Op maandag hebben we van Danny uitleg gekregen over asynchronisch programmeren. Dit betekent dat als je 1 functie uitvoert die lang duurt bijvoorbeeld, dat je toch verder kunt gaan met andere functies en dat hij dit tegelijkertijd uitvoert, in plaats van wachten tot die taak is voltooid. Dit betekent dat de applicatie niet stilstaat (freeze), maar gewoon door kan lopen.
 
 Dinsdag: Dinsdag zijn we vrij. Hierbij heb ik aan mijn project gewerkt.
 
